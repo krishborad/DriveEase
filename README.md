@@ -61,4 +61,4 @@ RAZORPAY_KEY_SECRET=
 
 ## 🎯 Author
 
-Ved Lathiya 🚀
+Krish Borad🔥
